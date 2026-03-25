@@ -1,0 +1,99 @@
+/* FULL PAGE BACKGROUND (Same as Booking) */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* LOGIN CONTAINER */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+
+/* GLASS CARD */
+.login-glass {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+
+    color: white;
+}
+
+/* HEADINGS */
+.login-glass h2 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.login-glass p {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* INPUT FIELDS */
+.login-glass .form-control {
+    width: 100%;
+    padding: 12px 15px;
+    margin-top: 5px;
+
+    background: rgba(255, 255, 255, 0.9);
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+
+    transition: 0.3s ease;
+}
+
+/* INPUT FOCUS EFFECT */
+.login-glass .form-control:focus {
+    background: white;
+    outline: none;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* LOGIN BUTTON */
+.login-glass .btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 15px;
+
+    background: linear-gradient(135deg, #00c853, #00e676);
+    border: none;
+    border-radius: 12px;
+
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.login-glass .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(0, 255, 150, 0.4);
+}
+
+/* REGISTER LINK */
+.login-glass a {
+    color: #ffd700;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-glass a:hover {
+    text-decoration: underline;
+}

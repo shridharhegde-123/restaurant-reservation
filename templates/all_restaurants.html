@@ -1,0 +1,422 @@
+{% extends "base.html" %}
+{% block content %}
+<link rel="stylesheet" href="{{ url_for('static', filename='all_restaurants.css') }}">
+<div class="container mt-5">
+    <div class="row mb-5">
+        <div class="col-12 text-center">
+            <h1 class="display-4 mb-4"> All Restaurants</h1>
+            <p class="lead">Choose your favorite dining spot</p>
+        </div>
+    </div>
+
+    <div class="row g-4">
+
+    
+         <!-- RESTAURANT 7 -  -->
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/naar kousali.j[g.jpg" 
+             class="card-img-top" alt="NAAR, Kasauli" style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">NAAR, Kasauli</h5>
+            
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+                 Himachal Pradesh
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/NAAR/@31.0014045,76.9387308,17z/data=!3m1!4b1!4m6!3m5!1s0x390563a4502f664f:0xf1e94b2631e92720!8m2!3d31.0013999!4d76.9413057!16s%2Fg%2F11vjl8shs0?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 4.2(700+ Reviews)</span>
+                <span class="badge bg-warning text-dark">Mixed</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='Carrots+Cloud+Kitchen') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+        
+      <!-- RESTAURANT 8 - CARROTS CLOUD KITCHEN ⭐ MAP READY -->
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/carrots cloud.jpg" 
+             class="card-img-top" alt="Carrots Cloud Kitchen" style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Carrots Cloud Kitchen</h5>
+            
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+              Ejipura Bengaluru
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/dir/?api=1&destination=12.9388,77.6258" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 3.5(570+ Reviews)</span>
+                <span class="badge bg-warning text-dark">Mixed</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='Carrots+Cloud+Kitchen') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+
+        <!-- RESTAURANT 9 -  -->
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/2024-03-18.jpg" 
+             class="card-img-top" alt="The Asian Curry House " style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">The Asian Curry House</h5>
+            
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+                 Sampige Rd, Bengaluru
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/The+Asian+Curry+House/@12.9920191,77.5681825,17z/data=!3m2!4b1!5s0x3bae162300608c7d:0xe8c76fea607322c4!4m6!3m5!1s0x3bae1721279c3a93:0x555d76906ab13573!8m2!3d12.9920139!4d77.5707574!16s%2Fg%2F11f5v4mwg5?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 4.9(1200+ Reviews)</span>
+                <span class="badge bg-success">Veg</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='The Asian Curry House') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+                <!-- RESTAURANT 10 -  -->
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/jalpan.jpg" 
+             class="card-img-top" alt="Jalpaan " style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Jalpaan</h5>
+            
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+                  Rajajinagar, Bengaluru
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/Jalpaan/@12.9988493,77.5143833,14z/data=!4m10!1m2!2m1!1sJalpaan!3m6!1s0x3bae3d8f85a4aec5:0x45c6c67a4db73199!8m2!3d12.9988493!4d77.5524921!15sCgdKYWxwYWFuWgkiB2phbHBhYW6SARdub3J0aF9pbmRpYW5fcmVzdGF1cmFudOABAA!16s%2Fg%2F119tl70tm?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 4.1(100+ Reviews)</span>
+                <span class="badge bg-success">Veg</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='Jalpaan') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+
+             <!-- RESTAURANT 11 - Sattvik restaurant -->
+
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/584400-1920x1080-desktop-1080p-restaurant-wallpaper-photo.jpg">  
+             <class="card-img-top" alt="Sattvik restaurant" style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Sattvik restaurant</h5>
+            
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+                 New Delhi
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/Sattvik+restaurant/@28.5294606,77.2169837,17z/data=!3m2!4b1!5s0x390ce18b1f463f8f:0xd23b80b9f3683c3a!4m6!3m5!1s0x390ce198c861e6b9:0x5a564453f2016569!8m2!3d28.5294559!4d77.2195586!16s%2Fg%2F11spwbrpcm?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 4.0(500+ Reviews)</span>
+                <span class="badge bg-success">Veg</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='Sattvik restaurant') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+
+                <!-- RESTAURANT 12 - Haven Sampoorna - Vegetarian Restaurant-->
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/trend20251001101318.jpg" 
+             class="card-img-top" alt="Haven Sampoorna - Vegetarian Restaurant" style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Haven Sampoorna - Vegetarian Restaurant</h5>
+            
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+                 Chennai, Tamil Nadu
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/Haven+Sampoorna/@13.0408323,80.2015173,13z/data=!4m10!1m2!2m1!1sHaven+Sampoorna+-+Vegetarian+Restaurant++chennai!3m6!1s0x3a525d882606aaab:0x79c4922b3aa4cd99!8m2!3d12.9903043!4d80.2188338!15sCjBIYXZlbiBTYW1wb29ybmEgLSBWZWdldGFyaWFuIFJlc3RhdXJhbnQgIGNoZW5uYWkiO1I2L2dlby90eXBlL3ZlZ2V0YXJpYW5fcmVzdGF1cmFudC9zZXJ2ZXNfdmVnZXRhcmlhbl9vbmx5iAEBWi8iLWhhdmVuIHNhbXBvb3JuYSB2ZWdldGFyaWFuIHJlc3RhdXJhbnQgY2hlbm5haZIBFXZlZ2V0YXJpYW5fcmVzdGF1cmFudOABAA!16s%2Fg%2F11tnk_bhjf?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 4.3(650+ Reviews)</span>
+                <span class="badge bg-success">Veg</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='Haven Sampoorna - Vegetarian Restaurant') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+
+            
+                <!-- RESTAURANT 13 - Haven Sampoorna - Vegetarian Restaurant-->
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/golconda-pavilion.jpg" 
+             class="card-img-top" alt="Golconda Pavilion" style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Golconda Pavilion</h5>
+            
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+               Hyderabad, Telangana
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/Golconda+Pavilion+-+ITC+Kohenur/@17.4323101,78.3825182,17z/data=!3m1!4b1!4m6!3m5!1s0x3bcb9122e2d9bdc7:0xd60fe2d5fc45ab8a!8m2!3d17.432305!4d78.3850931!16s%2Fg%2F11g22xlh2l?entry=ttu&g_ep=EgoyMDI2MDIxOC4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 4.6(300+ Reviews)</span>
+                <span class="badge bg-success">Veg</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='Golconda Pavilion') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+
+      <!-- RESTAURANT 9 -  -->
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/sultans-of-spice-koramangala-jb421.jpg" 
+             class="card-img-top" alt=" Spice Haven" style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Spice Haven</h5>
+            
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+                 Bengaluru, Koramangala
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/Spice+Heaven/@12.9515206,77.6952944,17z/data=!3m1!4b1!4m6!3m5!1s0x3bae13049fdfbbc5:0x16c41ab13abd7b57!8m2!3d12.9515154!4d77.6978693!16s%2Fg%2F11fcqwjryh?entry=ttu&g_ep=EgoyMDI2MDIyMi4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 3.9<(800+ Reviews)/span>
+                <span class="badge bg-success">Veg</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='The Asian Curry House') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/grillmaster.jpg" 
+             class="card-img-top" alt="Grill Masters" style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Grill Masters</h5>
+             
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+                  Bandra,Mumbai
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/The+Grill+Master/@19.0821104,72.7416961,12z/data=!4m10!1m2!2m1!1sGrill+Master+Bandra!3m6!1s0x3be7c97a312b41d3:0x177af67f5dd4f23!8m2!3d19.0821104!4d72.8817718!15sChNHcmlsbCBNYXN0ZXIgQmFuZHJhWhUiE2dyaWxsIG1hc3RlciBiYW5kcmGSAQpyZXN0YXVyYW504AEA!16s%2Fg%2F11ytvj8z11?entry=ttu&g_ep=EgoyMDI2MDIyMi4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 3.0(1500+ Reviews)</span>
+                <span class="badge bg-warning text-dark">Mixed</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='Carrots+Cloud+Kitchen') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/maini's greef leaf.jpg" 
+             class="card-img-top" alt="Maini's Green Leaf" style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Maini's Green Leaf</h5>
+             
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+                  UttaraPradesh
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/Maini's+Green+Leaf/@26.8467201,80.9463157,12z/data=!4m10!1m2!2m1!1sMaini's+Green+Leaf+UttaraPradesh!3m6!1s0x399b8f5c7c0c0c0c:0x5e8f8f8f8f8f8f8f!8m2!3d26.8467201!4d80.9463157!15sChpNaW5pJ3MgR3JlZW4gTGVhZiBVdHRhcmFQcmFkZXNoWhUiE2dyaWxsIG1hc3RlciBiYW5kcmGSAQpyZXN0YXVyYW504AEA!16s%2Fg%2F11ytvj8z11?entry=ttu&g_ep=EgoyMDI2MDIyMi4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 4.2(400+ Reviews)</span>
+                <span class="badge bg-warning text-dark">Mixed</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='Maini\'s Green Leaf') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/arabian garden.jpg" 
+             class="card-img-top" alt="Arabian Garden Seafood Restaurant" style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Arabian Garden Seafood Restaurant</h5>
+             
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+                  Chennai
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/ARABIAN+GARDEN+SEAFOOD+RESTAURANT/@12.8543178,79.8819132,10z/data=!3m1!5s0x3a52660fc8de1209:0x23cb74de65329471!4m10!1m2!2m1!1sseafood+palace++chennai!3m6!1s0x3a526736ac0578c3:0x8e41bad83e8439a7!8m2!3d13.0557434!4d80.2487855!15sChdzZWFmb29kIHBhbGFjZSAgY2hlbm5haVoYIhZzZWFmb29kIHBhbGFjZSBjaGVubmFpkgESc2VhZm9vZF9yZXN0YXVyYW504AEA!16s%2Fg%2F11ks3vc7nd?entry=ttu&g_ep=EgoyMDI2MDIyMi4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 4.4(200+ Reviews)</span>
+                <span class="badge bg-warning text-dark">Mixed</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='Arabian Garden Seafood Restaurant') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+
+<div class="col-lg-4 col-md-6">
+    <div class="card h-100 shadow-sm">
+        <!-- YOUR IMAGE (Instagram works!) -->
+        <img src="static/images/tandoor king.jpg" 
+             class="card-img-top" alt="Tandoor King Restaurant" style="height: 250px; object-fit: cover;">
+        <div class="card-body d-flex flex-column">
+            <h5 class="card-title">Tandoor King Restaurant</h5>
+             
+            <!-- LOCATION DISPLAY -->
+            <p class="card-text mb-2">
+                <i class="bi bi-geo-alt text-danger me-1"></i> 
+                  Gujarat
+            </p>
+            
+            <!-- ⭐ GOOGLE MAPS BUTTON - YOUR COORDINATES -->
+            <a href="https://www.google.com/maps/place/TANDOOR+KING+RESTAURANT/@23.2187223,72.8725067,12.19z/data=!4m10!1m2!2m1!1sTandoor+King!3m6!1s0x395e8614f3a74747:0x3af4270071618b69!8m2!3d22.998205!4d72.6345534!15sCgxUYW5kb29yIEtpbmdaDiIMdGFuZG9vciBraW5nkgEKcmVzdGF1cmFudOABAA!16s%2Fg%2F11s5zb8ld8?entry=ttu&g_ep=EgoyMDI2MDIyMi4wIKXMDSoASAFQAw%3D%3D" 
+               target="_blank" class="btn btn-outline-primary btn-sm w-100 mb-2">
+                📍 <strong>Get Directions</strong>
+            </a>
+            
+            <!-- RATINGS + TYPE -->
+            <div class="mb-3">
+                <span class="badge bg-success fs-6">⭐ 3.9(500+ Reviews)</span>
+                <span class="badge bg-warning text-dark">Non Veg</span>
+            </div>
+            
+            <!-- BOOK BUTTON -->
+            <a href="{{ url_for('book_table', restaurant_name='Tandoor King Restaurant') }}" 
+               class="btn btn-success mt-auto">Book Table</a>
+        </div>
+    </div>
+</div>
+
+    </div>
+</div>
+{% endblock %}

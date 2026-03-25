@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2 class="title">More Restaurants</h2>
+
+<div class="card-container">
+
+{% for r in restaurants %}
+
+<div class="card">
+
+    <img src="{{r.image}}">
+
+    <div class="card-body">
+        <h3>{{r.name}}</h3>
+        <p>{{r.location}}</p>
+        <p>{{r.rating}}</p>
+
+        {% if r.type == "Veg" %}
+            <span class="veg">Veg</span>
+        {% else %}
+            <span class="nonveg">Non-Veg</span>
+        {% endif %}
+    </div>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+{% endblock %}

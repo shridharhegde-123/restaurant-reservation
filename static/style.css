@@ -1,0 +1,39 @@
+/* =========================
+   CLEAN BASE LAYOUT
+========================= */
+
+/* Reset WITHOUT breaking Bootstrap */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #4174c0;
+    min-height: 100vh;
+}
+
+/* Do NOT override Bootstrap .container */
+.main-wrapper {
+    padding: 40px 0;
+}
+
+/* Navbar small enhancement */
+.navbar-brand {
+    font-weight: 700;
+}
+
+.nav-link:hover {
+    opacity: 0.8;
+}
+
+/* Flash Messages */
+.alert {
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background: #212529;
+    color: #fff;
+}

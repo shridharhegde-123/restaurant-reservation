@@ -1,0 +1,24 @@
+/* REGISTER - DUAL GLASS FORM */
+.register-container {
+    min-height: 100vh; display: flex; align-items: center;
+    background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+    background-size: 400% 400%; animation: gradientShift 15s ease infinite;
+}
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+.register-glass {
+    background: rgba(255,255,255,0.1); backdrop-filter: blur(30px);
+    border: 1px solid rgba(255,255,255,0.4); border-radius: 30px;
+    box-shadow: 0 25px 70px rgba(0,0,0,0.3); padding: 3.5rem;
+}
+.register-glass .input-group {
+    background: rgba(255,255,255,0.2); backdrop-filter: blur(15px);
+    border-radius: 20px; border: 1px solid rgba(255,255,255,0.3);
+}
+.register-glass .btn-warning {
+    background: linear-gradient(45deg, #ffd700, #ffed4a); border: none;
+    box-shadow: 0 12px 35px rgba(255,215,0,0.4);
+}

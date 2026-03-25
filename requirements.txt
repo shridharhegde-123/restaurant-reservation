@@ -1,0 +1,4 @@
+Flask==3.0.3
+Flask-PyMongo==3.0.1
+Flask-Bcrypt==1.0.1
+stripe==6.15.0  # add stripe library for real payments

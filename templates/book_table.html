@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='book_table.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="book-hero">
+    <div class="container">
+
+        <!-- Page Header -->
+        <h1>Reserve Your Table 🍽️</h1>
+        <h2>{{ restaurant_name }}</h2>
+        <p class="restaurant-type">
+            {{ restaurant_type }} Restaurant
+        </p>
+
+        <!-- Booking Card -->
+        <div class="book-card">
+            <form method="POST">
+
+                <div class="form-group">
+                    <label>Booking Date</label>
+                    <input type="date" name="booking_date" min="{{ today }}" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Booking Time</label>
+                    <input type="time" name="booking_time" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Number of Guests</label>
+                    <select name="guests" required>
+                        <option value="">Select Guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5 Guests</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Meals</label>
+                    <div class="meal-options">
+                        <label><input type="checkbox" name="meals" value="Starter"> Starter</label>
+                        <label><input type="checkbox" name="meals" value="Main Course"> Main Course</label>
+                        <label><input type="checkbox" name="meals" value="Dessert"> Dessert</label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Other Requests</label>
+                    <textarea name="other_request" placeholder="Any special arrangements?"></textarea>
+                </div>
+
+                <button type="submit" class="book-btn">
+                    Proceed to Payment →
+                </button>
+
+            </form>
+        </div>
+
+    </div>
+</div>
+{% endblock %}

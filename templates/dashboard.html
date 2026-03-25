@@ -1,0 +1,67 @@
+{% extends 'base.html' %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='dashboard.css') }}">
+{% endblock %}
+
+{% block content %}
+<div class="dashboard-hero">
+    <div class="container">
+        <!-- Welcome Header -->
+        <h1>Welcome {{ session.get('user_name') or 'Guest' }}! 👋</h1>
+        <h2>🍽️ Featured Restaurants</h2>
+
+        <!-- HORIZONTAL RESTAURANT TRACK -->
+        <div class="restaurant-track">
+            <!-- Restaurant 1: Udupi Palace -->
+            <div class="restaurant-card">
+                <img src="static/images/udupi-palace.jpg" alt="Udupi Palace">
+                <div class="restaurant-card-body">
+                    <h3>Udupi Palace</h3>
+                    <p>Bengaluru ⭐ 4.5 (500+ Reviews)</p>
+                    <span class="restaurant-veg">Pure Veg</span>
+                    <a href="{{ url_for('book_table', restaurant_name='Udupi+Palace') }}" class="restaurant-btn-book">Book Table</a>
+                </div>
+            </div>
+
+            <!-- Restaurant 2: Empire -->
+            <div class="restaurant-card">
+                <img src="static/images/photo.jpg" alt="Empire">
+                <div class="restaurant-card-body">
+                    <h3>Empire Restaurant</h3>
+                    <p>BTM Layout ⭐ 4.2 (1200+ Reviews)</p>
+                    <span class="restaurant-nonveg">Non-Veg</span>
+                    <a href="{{ url_for('book_table', restaurant_name='Empire') }}" class="restaurant-btn-book">Book Table</a>
+                </div>
+            </div>
+
+            <!-- Restaurant 3: Meghana Foods -->
+            <div class="restaurant-card">
+                <img src="static/images/mosaic.jpg" alt="Meghana Foods">
+                <div class="restaurant-card-body">
+                    <h3>Mosaic</h3>
+                    <p>Indiranagar ⭐ 4.6 (2000+ Reviews)</p>
+                    <span class="restaurant-nonveg">Non-Veg</span>
+                    <a href="{{ url_for('book_table', restaurant_name='Mosaic') }}" class="restaurant-btn-book">Book Table</a>
+            
+                </div>
+            </div>
+
+            <!-- Restaurant 4: Vidya Bhavan -->
+            <div class="restaurant-card">
+                <img src="static/images/photo7jpg.jpg" alt="Vidya Bhavan">
+                <div class="restaurant-card-body">
+                    <h3>Vidya Bhavan</h3>
+                    <p>Mysore ⭐ 4.8 (800+ Reviews)</p>
+                    <span class="restaurant-veg">Pure Veg</span>
+                    <a href="{{ url_for('book_table', restaurant_name='Vidya+Bhavan') }}" class="restaurant-btn-book">Book Table</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- View All Button -->
+        <a href="{{ url_for('all_restaurants') }}" class="dashboard-view-all">
+            View All Restaurants
+        </a>
+    </div>
+</div>
+{% endblock %}

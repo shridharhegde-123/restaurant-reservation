@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Profile{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='profile.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<div class="profile-hero text-center">
+    <div class="container position-relative">
+        <img src="https://ui-avatars.com/api/?name={{ user['name'] }}&size=150&background=random"
+             class="profile-avatar mb-3">
+
+        <h2 class="fw-bold">{{ user['name'] }}</h2>
+        <p class="lead">{{ user['email'] }}</p>
+    </div>
+</div>
+
+<!-- PROFILE CARD -->
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="profile-card p-4">
+
+                <h4 class="mb-4">Update Profile</h4>
+
+                <form method="POST">
+                    <div class="mb-3">
+                        <label class="form-label">Name</label>
+                        <input type="text" 
+                               name="name" 
+                               value="{{ user['name'] }}" 
+                               class="form-control rounded-pill">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100 rounded-pill">
+                        Update Name
+                    </button>
+                </form>
+
+                <hr class="my-4">
+
+                <div class="d-grid">
+                    <a href="{{ url_for('change_password') }}" 
+                       class="btn btn-warning rounded-pill">
+                        Change Password
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}

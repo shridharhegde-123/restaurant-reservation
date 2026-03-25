@@ -1,0 +1,282 @@
+/* ============================= */
+/* MODERN PROFILE DASHBOARD CSS */
+/* ============================= */
+
+/* FULL PAGE BACKGROUND */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url("static/images/mosaic.jpg") no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    position: relative;
+}
+
+/* DARK OVERLAY */
+body::before {
+    content: "";
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.7);
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* PROFILE HERO - MODERN GRADIENT */
+.profile-hero {
+    background: linear-gradient(135deg, #6d9d9e 0%, #c45c81 100%);
+    color: rgb(11, 11, 11);
+    padding: 4rem 0;
+    position: relative;
+    overflow: hidden;
+    min-height: 40vh;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.profile-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><defs><pattern id='grain' width='100' height='100' patternUnits='userSpaceOnUse'><circle cx='25' cy='25' r='1' fill='%23ffffff' opacity='0.1'/><circle cx='75' cy='75' r='1.5' fill='%23ffffff' opacity='0.05'/></pattern></defs><rect width='100' height='100' fill='url(%23grain)'/></svg>");
+    opacity: 0.6;
+    z-index: 1;
+}
+
+.profile-hero > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* HERO CONTENT */
+.profile-hero h1 {
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    font-weight: 900;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+    background: linear-gradient(45deg, #8e9f4f, #96b34d);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.profile-hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* PROFILE AVATAR */
+.profile-avatar {
+    width: 150px;
+    height: 150px;
+    border: 5px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+    object-fit: cover;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    margin: 0 auto 25px;
+    display: block;
+}
+
+.profile-avatar:hover {
+    transform: scale(1.08) rotate(5deg);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.4);
+    border-color: rgba(255,255,255,0.6);
+}
+
+/* MAIN PROFILE CARD */
+.profile-card {
+    background: rgba(246, 194, 145, 0.95);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(12, 12, 12, 0.5);
+    border-radius: 20px;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    position: relative;
+    overflow: hidden;
+    margin: 0 auto;
+    max-width: 600px;
+}
+
+.profile-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #909cd2, #ce3a49, #f7931e);
+    z-index: 2;
+}
+
+.profile-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* FORM LABELS */
+.form-label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #2c3e50;
+    font-size: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* FORM INPUTS */
+.profile-card input,
+.profile-card select {
+    width: 100%;
+    padding: 16px 20px;
+    border-radius: 12px;
+    border: 2px solid rgba(102, 126, 234, 0.2);
+    font-size: 1rem;
+    background: rgba(195, 120, 120, 0.9);
+    color: #0a0a0a;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    margin-bottom: 20px;
+}
+
+.profile-card input:focus,
+.profile-card select:focus {
+    outline: none;
+    border-color: #667eea;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.15);
+    transform: translateY(-2px);
+    background: rgb(224, 130, 130);
+}
+
+/* PROFILE BUTTON */
+.profile-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    padding: 18px 30px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: rgb(14, 14, 14);
+    text-transform: uppercase;
+    transition: all 0.4s ease;
+    box-shadow: 0 15px 40px rgba(20, 21, 21, 0.4);
+    position: relative;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+.profile-btn::before {
+    content: '✨';
+    margin-right: 10px;
+}
+
+.profile-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 60px rgba(11, 11, 11, 0.6);
+}
+
+/* BACK LINK */
+.profile-card a {
+    color: #131313 !important;
+    font-weight: 600;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: 2px solid rgba(255, 193, 7, 0.3);
+    display: inline-block;
+    margin-top: 20px;
+    transition: all 0.3s ease;
+    background: rgba(255, 193, 7, 0.15);
+}
+
+.profile-card a:hover {
+    color: rgb(58, 37, 37) !important;
+    background: rgba(255, 193, 7, 0.3);
+    transform: translateY(-3px);
+    letter-spacing: 1px;
+}
+
+/* ALERTS */
+.alert-success {
+    background: rgba(102, 126, 234, 0.2);
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(102, 126, 234, 0.4);
+    border-radius: 15px;
+    color: rgb(17, 16, 16);
+    padding: 15px 20px;
+    margin-bottom: 25px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .profile-hero {
+        padding: 3rem 0;
+    }
+    
+    .profile-hero h1 {
+        font-size: 2.2rem;
+        letter-spacing: 1px;
+    }
+    
+    .profile-avatar {
+        width: 120px;
+        height: 120px;
+    }
+    
+    .profile-card {
+        margin: 0 20px;
+        padding: 25px !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 0 15px;
+    }
+    
+    .profile-card {
+        margin: 0 15px;
+        padding: 20px !important;
+    }
+    
+    .profile-avatar {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+/* ANIMATIONS */
+@keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+
+.profile-hero {
+    animation: float 6s ease-in-out infinite;
+}
+
+.profile-card {
+    animation: float 6s ease-in-out infinite 1s;
+}
